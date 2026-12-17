@@ -6,9 +6,9 @@ A modern deep learning revisit to a classic computer vision problem, replacing a
 
 ## Project story
 
-A year ago, during the *Introduction to Information Technology* course at **HCMUS**, my team worked on a handwritten digit recognition project. Without prior knowledge of Machine Learning, we implemented a basic model using **K-Nearest Neighbors (KNN)** algorithm. The outcome was extremely disappointing, where both training and inference times were painfully slow, and prediction accuracy fell well below expectations.
+A year ago, during the *Introduction to Information Technology* course at HCMUS, my team worked on a handwritten digit recognition project. Without prior knowledge of Machine Learning, we implemented a basic model using K-Nearest Neighbors (KNN) algorithm. The outcome was extremely disappointing, where both training and inference times were painfully slow, and prediction accuracy fell well below expectations.
 
-One year later, I armed with foundational knowledge in Machine Learning and Deep Learning, then I returned to this problem with a modern approach. While I also experimented with a **Vision Transformer (ViT)** architecture, it did not outperform a convolutional approach on a dataset of this scale. Consequently, this repository showcases a custom **12-layer ResNet-style CNN** that delivers both fast convergence and high accuracy.
+One year later, I armed with foundational knowledge in Machine Learning and Deep Learning, then I returned to this problem with a modern approach. While I also experimented with a Vision Transformer (ViT) architecture, it did not outperform a convolutional approach on a dataset of this scale. Consequently, this repository showcases a custom **12-layer ResNet-style CNN** that delivers both fast convergence and high accuracy.
 
 ---
 
@@ -77,4 +77,4 @@ The notebook also includes:
    cd https://github.com/LeatuyrBertyk/Handwritten-Digits-Recognition
    ```
 
-2. Open and run the Jupyter Notebook (locally or on Google Colab) to reproduce preprocessing, training, evaluation, and feature map visualizations.
+2. Open and run the Jupyter Notebook (locally or on [Google Colab](https://colab.research.google.com/)) to reproduce preprocessing, training, evaluation, and feature map visualizations.
